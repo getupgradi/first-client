@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ary" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صالون ياسمين، فاس: شدي الوقت ديالك</title><meta name="description" content="قطيع، براشينغ، صباغة وبروتيين ففاس. ختاري الوقت وسولينا فالواتساب."><meta property="og:title" content="صالون ياسمين، فاس"><meta property="og:description" content="ختاري الخدمة والوقت، وسولينا فالواتساب."><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#3D0F24;color:#FFE3D8;font:500 18px/1.6 Tajawal,Tahoma,sans-serif}.in{max-width:1040px;margin:auto;padding:0 24px}
+header{padding-top:52px;font:500 23px "Reem Kufi",Tahoma}h1{font:700 clamp(58px,16vw,120px)/1.12 "Reem Kufi",Tahoma;margin:8px 0 0}
+#hair{display:block;width:100%;height:172px;margin:6px 0}#hair path{fill:none;stroke-width:5;stroke-linecap:round;transition:d .7s ease,stroke .6s}
+.lab{margin:0 0 7px;font-size:16px;opacity:.85}.row{display:flex;gap:8px;margin-bottom:12px}.row button{flex:1;min-height:46px;border-radius:40px;border:1.5px solid #ffe3d877;background:none;color:inherit;font:700 16px Tajawal,Tahoma;padding:0 4px;cursor:pointer}.row button[aria-pressed=true]{background:#FF9CB6;border-color:#FF9CB6;color:#3D0F24}
+.go{display:block;text-align:center;background:#FFE3D8;color:#3D0F24;text-decoration:none;font-weight:700;font-size:19px;border-radius:40px;padding:14px;margin-top:18px}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.top{min-height:min(100vh,846px)}.sv{background:#FFE3D8;color:#3D0F24;padding:64px 0;margin-top:48px}h2{font:700 clamp(38px,10vw,64px)/1.2 "Reem Kufi",Tahoma;margin-bottom:18px}.sv ul{padding:0}.sv li{list-style:none;font:500 30px/1.3 "Reem Kufi",Tahoma;padding:16px 0;border-top:1.5px solid #3d0f2433}.hr{padding:60px 0 30px}.gap{display:inline-block;margin-top:14px;border:2px dashed #ff9cb6;border-radius:30px;padding:8px 20px}footer{padding:18px 0 34px;font-size:15px;opacity:.85}
+@media(min-width:800px){.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="in top"><header>صالون ياسمين، فاس</header><div class="two"><div><h1>شعرك، على خاطرك.</h1><svg id="hair" viewBox="0 0 342 172" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+<div><p class="lab">شنو بغيتي؟</p><div class="row" id="s"></div><p class="lab">أينا نهار؟</p><div class="row" id="d"></div><p class="lab">مع شحال؟</p><div class="row" id="h"></div><a class="go" id="go" href="https://wa.me/?text=%D8%B3%D9%84%D8%A7%D9%85">سولينا واش خاوي</a></div></div></div>
+<section class="sv"><div class="in"><h2>شنو كنديرو</h2><ul><li>قطيع</li><li>براشينغ</li><li>صباغة</li><li>بروتيين</li></ul><span class="gap" data-missing="الثمن ديال كل خدمة">الثمن: كيتزاد من عند الصالون</span></div></section>
+<section class="hr"><div class="in"><h2>إمتى حالين</h2><p>من الثلاثاء حتى الأحد، من 10:00 حتى 19:00.<br>الاثنين سادين.</p></div></section>
+<footer><div class="in">هادا اقتراح ديال سيت، ماشي السيت الرسمي ديال الصالون.</div></footer>
+<script>
+const O={s:['قطيع','براشينغ','صباغة','بروتيين'],d:['الخميس','الجمعة','السبت','الأحد'],h:['10:00','12:00','15:00','17:00']},P={s:1,d:0,h:2},$=i=>document.getElementById(i);
+const K=[{a:30,l:230,c:['#FF9CB6','#ffb8a0']},{a:20,l:342,c:['#FF9CB6','#e0708f']},{a:30,l:342,c:['#ffb03b','#e2572b']},{a:3,l:342,c:['#ffe3d8','#d9a596']}];
+for(let i=0;i<9;i++)$('hair').append(document.createElementNS('http://www.w3.org/2000/svg','path'));
+function draw(){const k=K[P.s];[...$('hair').children].forEach((p,i)=>{const y=14+i*18,a=k.a*(1-i*.03),l=k.l;p.style.d=`path("M342 ${y} C ${342-l*.3} ${y-a*1.6}, ${342-l*.55} ${y+a*2}, ${342-l} ${y+a*.3}")`;p.setAttribute('d',p.style.d.slice(6,-2)||`M342 ${y} C ${342-l*.3} ${y-a*1.6}, ${342-l*.55} ${y+a*2}, ${342-l} ${y+a*.3}`);p.style.stroke=k.c[i%2]});
+$('go').href='https://wa.me/?text='+encodeURIComponent(`سلام، بغيت ${O.s[P.s]} نهار ${O.d[P.d]} مع ${O.h[P.h]}. واش خاوي؟`)}
+for(const g in O)O[g].forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed',P[g]===i);b.onclick=()=>{P[g]=i;[...$(g).children].forEach((c,j)=>c.setAttribute('aria-pressed',i===j));draw()};$(g).append(b)});draw();
+</script></body></html>
